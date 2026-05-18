@@ -1,0 +1,470 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mental Labs | "NoEraClean" Amplificator & Community Forums</title>
+    <!-- Modern Typography: Google Fonts Outfit & Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- FontAwesome for Premium Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- Background Ambient Glows -->
+    <div class="ambient-glow glow-1"></div>
+    <div class="ambient-glow glow-2"></div>
+
+    <!-- MAIN HEADER & NAVIGATION -->
+    <header class="main-header" id="main-header">
+        <div class="nav-container">
+            <a href="#home" class="logo" id="nav-logo">
+                <span class="logo-icon"><i class="fa-solid fa-wave-square"></i></span>
+                <span class="logo-text">MENTAL<span>LABS</span></span>
+            </a>
+            
+            <nav class="nav-links">
+                <a href="#home" class="nav-link active" id="link-home"><i class="fa-solid fa-house"></i> Inicio</a>
+                <a href="#forums" class="nav-link" id="link-forums"><i class="fa-solid fa-comments"></i> Comunidad</a>
+                <a href="#about" class="nav-link" id="link-about"><i class="fa-solid fa-circle-info"></i> Nosotros</a>
+            </nav>
+
+            <div class="nav-actions">
+                <button class="btn btn-primary btn-nav-download" id="btn-nav-dl"><i class="fa-solid fa-download"></i> Descargar</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- MAIN CONTENT SPA ROUTING PANELS -->
+    <main class="content-wrapper">
+
+        <!-- 1. LANDING PAGE PANEL -->
+        <section id="sec-home" class="spa-section active">
+            <!-- Hero Grid -->
+            <div class="hero-section">
+                <div class="hero-content">
+                    <span class="hero-badge"><i class="fa-solid fa-fire"></i> Lanzamiento Oficial</span>
+                    <h1 class="hero-title">El fin de la distorsión aburrida.</h1>
+                    <p class="hero-subtitle">Conoce el <strong>"NoEraClean" Amplificator</strong>: una emulación digital de válvulas hiper-realista diseñada para guitarristas que buscan crudeza, dinámica y toneladas de ganancia sin comprometer la pureza de sus dedos.</p>
+                    <div class="hero-actions">
+                        <button class="btn btn-primary btn-large" id="btn-hero-download"><i class="fa-solid fa-download"></i> Obtener Gratis</button>
+                        <button class="btn btn-secondary btn-large" id="btn-hero-explore"><i class="fa-solid fa-comments"></i> Comunidad de Presets</button>
+                    </div>
+                    <div class="hero-stats">
+                        <div class="stat-item">
+                            <span class="stat-val">0 ms</span>
+                            <span class="stat-lbl">Latencia</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-val">64-bit</span>
+                            <span class="stat-lbl">Motor DSP</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-val">4.9/5</span>
+                            <span class="stat-lbl">Rating</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="hero-visual">
+                    <div class="visual-wrapper">
+                        <!-- Premium generated amp image -->
+                        <img src="assets/noeraclean_plugin_ui.png" alt="NoEraClean Guitar Amplifier Plugin UI" class="amp-mockup-img" id="img-amp-mockup">
+                        <div class="glow-indicator"></div>
+                        <div class="interactive-tag"><i class="fa-solid fa-sliders"></i> Amplificador Virtual</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Features Section -->
+            <div class="section-container features-grid-section">
+                <div class="section-header text-center">
+                    <h2 class="section-title">Ingeniería Acústica sin Límites</h2>
+                    <p class="section-subtitle">Hemos modelado cada componente analógico desde cero para garantizar un comportamiento dinámico idéntico al hardware real.</p>
+                </div>
+                <div class="features-grid">
+                    <div class="feature-card">
+                        <div class="feature-icon"><i class="fa-solid fa-microchip"></i></div>
+                        <h3 class="feature-title">Válvulas Dinámicas</h3>
+                        <p class="feature-desc">Modelado físico de válvulas 12AX7 y EL34 con comportamiento dinámico ante la fuerza de la púa.</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon"><i class="fa-solid fa-guitar"></i></div>
+                        <h3 class="feature-title">Cabinet Sim Avanzado</h3>
+                        <p class="feature-desc">Cargador de impulsos (IR) integrado de pantallas 4x12 con 6 posiciones de micrófono virtual.</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon"><i class="fa-solid fa-bolt"></i></div>
+                        <h3 class="feature-title">Cero Latencia Real</h3>
+                        <p class="feature-desc">Código ensamblado a bajo nivel y altamente optimizado para tocar en vivo o sesiones de grabación sin retrasos.</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon"><i class="fa-solid fa-filter"></i></div>
+                        <h3 class="feature-title">Pedalboard Incluida</h3>
+                        <p class="feature-desc">Puerta de ruido ultra-rápida, overdrive tipo TS9 y booster analógico integrados en la cadena.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Community Highlights widget -->
+            <div class="section-container community-teaser">
+                <div class="teaser-card">
+                    <div class="teaser-info">
+                        <span class="teaser-badge">Soporte y Comunidad</span>
+                        <h2 class="teaser-title">Sintoniza con el Foro de Mental Labs</h2>
+                        <p class="teaser-text">¿Quieres compartir tu mejor preset de metal? ¿Tienes alguna idea para mejorar el sonido? ¿O has encontrado algún bug molesto? Nuestro equipo de ingenieros y cientos de guitarristas interactúan a diario para evolucionar el software.</p>
+                        <button class="btn btn-accent" id="btn-teaser-forums"><i class="fa-solid fa-angles-right"></i> Entrar al Foro de la Comunidad</button>
+                    </div>
+                    <div class="teaser-live-stats">
+                        <h3 class="stats-title"><i class="fa-solid fa-signal text-pulse"></i> Actividad en Vivo</h3>
+                        <div class="teaser-threads-list" id="teaser-threads-container">
+                            <!-- Populated dynamically via JS -->
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 2. COMMUNITY FORUM PANEL -->
+        <section id="sec-forums" class="spa-section">
+            <div class="forum-layout">
+                
+                <!-- Forum Sidebar (Filters and Categories) -->
+                <aside class="forum-sidebar">
+                    <div class="forum-search-box">
+                        <i class="fa-solid fa-magnifying-glass search-icon"></i>
+                        <input type="text" id="forum-search-input" placeholder="Buscar hilos...">
+                    </div>
+                    
+                    <div class="sidebar-block">
+                        <h3 class="sidebar-title">Categorías</h3>
+                        <div class="forum-categories">
+                            <button class="category-btn active" data-cat="all" id="btn-cat-all">
+                                <span class="cat-icon"><i class="fa-solid fa-list"></i></span>
+                                <span class="cat-name">Todos los Hilos</span>
+                                <span class="cat-count" id="count-all">0</span>
+                            </button>
+                            <button class="category-btn" data-cat="presets" id="btn-cat-presets">
+                                <span class="cat-icon"><i class="fa-solid fa-sliders"></i></span>
+                                <span class="cat-name">Presets e Instrumentos</span>
+                                <span class="cat-count" id="count-presets">0</span>
+                            </button>
+                            <button class="category-btn" data-cat="general" id="btn-cat-general">
+                                <span class="cat-icon"><i class="fa-solid fa-earth-americas"></i></span>
+                                <span class="cat-name">Discusión General</span>
+                                <span class="cat-count" id="count-general">0</span>
+                            </button>
+                            <button class="category-btn" data-cat="bugs" id="btn-cat-bugs">
+                                <span class="cat-icon"><i class="fa-solid fa-bug"></i></span>
+                                <span class="cat-name">Reporte de Bugs</span>
+                                <span class="cat-count" id="count-bugs">0</span>
+                            </button>
+                            <button class="category-btn" data-cat="suggestions" id="btn-cat-suggestions">
+                                <span class="cat-icon"><i class="fa-solid fa-lightbulb"></i></span>
+                                <span class="cat-name">Sugerencias</span>
+                                <span class="cat-count" id="count-suggestions">0</span>
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="sidebar-block info-sidebar-block">
+                        <h4><i class="fa-solid fa-circle-question"></i> Normas del Foro</h4>
+                        <p>Sé respetuoso con otros músicos, comparte tus mejores cadenas de presets y reporta fallos con detalles claros de tu DAW y S.O.</p>
+                    </div>
+                </aside>
+
+                <!-- Forum Main Area -->
+                <div class="forum-main-content">
+                    
+                    <!-- Threads list view -->
+                    <div id="forum-list-view">
+                        <div class="forum-view-header">
+                            <div>
+                                <h1 class="forum-heading" id="forum-category-title">Todos los Hilos</h1>
+                                <p class="forum-subheading">Explora las discusiones, presets y comparte tus dudas con el equipo.</p>
+                            </div>
+                            <button class="btn btn-accent" id="btn-create-thread-trigger"><i class="fa-solid fa-plus"></i> Crear Hilo</button>
+                        </div>
+
+                        <!-- Sorting and Filtering stats -->
+                        <div class="forum-filter-bar">
+                            <span class="results-info" id="forum-results-count">Mostrando 0 hilos</span>
+                            <div class="forum-sorting">
+                                <label for="forum-sort-select">Ordenar por:</label>
+                                <select id="forum-sort-select" class="forum-select">
+                                    <option value="newest">Más recientes</option>
+                                    <option value="popular">Más valorados (Upvotes)</option>
+                                    <option value="comments">Más comentados</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <!-- Main threads container -->
+                        <div class="threads-container" id="threads-list-container">
+                            <!-- Populated dynamically via JS -->
+                        </div>
+                    </div>
+
+                    <!-- Single Thread detail view -->
+                    <div id="forum-detail-view" class="hidden">
+                        <div class="detail-header">
+                            <button class="btn btn-secondary btn-small" id="btn-back-to-list"><i class="fa-solid fa-arrow-left"></i> Volver a la Lista</button>
+                            <div class="thread-meta-actions">
+                                <span class="category-tag-badge" id="detail-category-badge">Bugs</span>
+                            </div>
+                        </div>
+
+                        <!-- Thread original post -->
+                        <article class="thread-original-post" id="detail-original-post">
+                            <!-- Loaded via JS -->
+                        </article>
+
+                        <!-- Comments Section -->
+                        <div class="comments-section">
+                            <h3 class="comments-count-title"><i class="fa-solid fa-reply-all"></i> <span id="detail-comments-count-text">0 Respuestas</span></h3>
+                            
+                            <!-- Comments timeline -->
+                            <div class="comments-timeline" id="detail-comments-container">
+                                <!-- Loaded via JS -->
+                            </div>
+
+                            <!-- Comment Post Form -->
+                            <div class="add-comment-card">
+                                <h3>Añadir una Respuesta</h3>
+                                <form id="form-add-comment">
+                                    <div class="form-row">
+                                        <div class="form-group flex-1">
+                                            <label for="comment-author">Tu Nombre / Usuario</label>
+                                            <input type="text" id="comment-author" placeholder="Ej. Rocker_99" required class="forum-input">
+                                        </div>
+                                    </div>
+                                    <div class="form-group">
+                                        <label for="comment-body">Tu Respuesta</label>
+                                        <textarea id="comment-body" rows="5" placeholder="Escribe tu comentario o comparte tus presets técnicos aquí..." required class="forum-textarea"></textarea>
+                                    </div>
+                                    <button type="submit" class="btn btn-accent"><i class="fa-solid fa-paper-plane"></i> Publicar Respuesta</button>
+                                </form>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- 3. ABOUT US PANEL -->
+        <section id="sec-about" class="spa-section">
+            <div class="about-container">
+                <div class="about-hero text-center">
+                    <span class="about-badge">Mental Labs</span>
+                    <h1 class="about-title">Donde el Alma Analógica se encuentra con la Precisión Digital.</h1>
+                    <p class="about-lead">Nacimos del amor por el sonido de las válvulas distorsionadas, la física acústica y la frustración de no encontrar un software que capturase el "alma" y la dinámica de un ampli real.</p>
+                </div>
+
+                <div class="about-grid">
+                    <div class="about-card img-card">
+                        <div class="about-card-content">
+                            <span class="card-accent-label">Filosofía</span>
+                            <h2>Desarrollo Guiado por la Comunidad</h2>
+                            <p>Creemos que el mejor software de música no se diseña en una oficina cerrada. Por eso creamos nuestro sistema de foros integrado. Cada reporte de bug de nuestros usuarios, cada Preset compartido y cada sugerencia de funcionalidad se lee por nuestros ingenieros jefe de DSP y acústica.</p>
+                            <p>Mental Labs evoluciona a la par de las necesidades del guitarrista real, del productor de habitación y de los ingenieros profesionales.</p>
+                        </div>
+                    </div>
+
+                    <div class="about-card tech-card">
+                        <div class="about-card-content">
+                            <span class="card-accent-label">Tecnología</span>
+                            <h2>Ingeniería Acústica sin Latencia</h2>
+                            <p>Nuestros algoritmos están escritos directamente en C++ utilizando optimizaciones SIMD de CPU avanzadas. Esto permite que el amplificador "NoEraClean" consuma una fracción mínima de CPU y sea capaz de procesar señales a latencias de nivel de milisegundos en tiempo real.</p>
+                            <ul class="about-list">
+                                <li><i class="fa-solid fa-check text-orange"></i> Emulaciones de transformadores no lineales.</li>
+                                <li><i class="fa-solid fa-check text-orange"></i> Respuesta de impulsos espectrales de fase lineal.</li>
+                                <li><i class="fa-solid fa-check text-orange"></i> Estabilidad de impedancia interactiva.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Meet the Team -->
+                <div class="team-section">
+                    <h2 class="text-center team-heading">Nuestro Equipo</h2>
+                    <div class="team-grid">
+                        <div class="team-member-card">
+                            <div class="member-avatar"><i class="fa-solid fa-music"></i></div>
+                            <h3>Sergio</h3>
+                            <span class="member-role">DSP & Acoustic Engineer</span>
+                            <p>Guitarrista y matemático. Encargado de modelar las ecuaciones diferenciales de las válvulas termoiónicas.</p>
+                        </div>
+                        <div class="team-member-card">
+                            <div class="member-avatar"><i class="fa-solid fa-code"></i></div>
+                            <h3>Alex</h3>
+                            <span class="member-role">C++ Core Architect</span>
+                            <p>Desarrollador de sistemas de audio de alto rendimiento y fanático del thrash metal de los 80.</p>
+                        </div>
+                        <div class="team-member-card">
+                            <div class="member-avatar"><i class="fa-solid fa-users"></i></div>
+                            <h3>Martina</h3>
+                            <span class="member-role">Community & UI Designer</span>
+                            <p>Encargada de conectar el feedback del foro con las especificaciones técnicas del equipo.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="main-footer">
+        <div class="footer-container">
+            <div class="footer-brand">
+                <div class="logo">
+                    <span class="logo-icon"><i class="fa-solid fa-wave-square"></i></span>
+                    <span class="logo-text">MENTAL<span>LABS</span></span>
+                </div>
+                <p class="footer-desc">Desarrolladores de software musical de alta definición para músicos inquietos.</p>
+            </div>
+            <div class="footer-links-group">
+                <h4>Navegación</h4>
+                <a href="#home" class="footer-link">Inicio</a>
+                <a href="#forums" class="footer-link">Foros de la Comunidad</a>
+                <a href="#about" class="footer-link">Sobre Nosotros</a>
+            </div>
+            <div class="footer-links-group">
+                <h4>Soporte</h4>
+                <a href="#forums" class="footer-link">Reportar un Bug</a>
+                <a href="#forums" class="footer-link">Enviar Preset</a>
+                <a href="#" class="footer-link">Manual de Usuario</a>
+            </div>
+            <div class="footer-newsletter">
+                <h4>Newsletter Técnica</h4>
+                <p>Recibe notificaciones cuando lancemos parches o nuevos plugins.</p>
+                <form class="newsletter-form" id="newsletter-form">
+                    <input type="email" placeholder="Ingresa tu email" required class="footer-input">
+                    <button type="submit" class="btn btn-accent btn-small">Suscribirse</button>
+                </form>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Mental Labs. Todos los derechos reservados. Diseñado para guitarristas con actitud.</p>
+        </div>
+    </footer>
+
+    <!-- INTERACTIVE DOWNLOAD MODAL -->
+    <div class="modal-overlay hidden" id="dl-modal">
+        <div class="modal-card modal-dl-card">
+            <button class="modal-close-btn" id="btn-close-dl-modal"><i class="fa-solid fa-xmark"></i></button>
+            <div class="modal-header">
+                <span class="modal-badge"><i class="fa-solid fa-download"></i> Instalación</span>
+                <h2>Descargar "NoEraClean" Amplificator</h2>
+                <p>Selecciona tu sistema operativo para obtener el instalador gratuito.</p>
+            </div>
+            
+            <!-- OS Selection Cards -->
+            <div class="os-cards-grid" id="os-cards-container">
+                <div class="os-card" data-os="win" id="card-os-win">
+                    <div class="os-icon"><i class="fa-brands fa-windows"></i></div>
+                    <h3>Windows</h3>
+                    <p class="os-meta">Windows 10 / 11 (64-bit)</p>
+                    <span class="os-format">VST3 / AAX / Standalone</span>
+                </div>
+                <div class="os-card" data-os="mac" id="card-os-mac">
+                    <div class="os-icon"><i class="fa-brands fa-apple"></i></div>
+                    <h3>macOS</h3>
+                    <p class="os-meta">OS Catalina o superior (Intel / Apple Silicon M1/M2)</p>
+                    <span class="os-format">VST3 / AU / AAX / Standalone</span>
+                </div>
+                <div class="os-card" data-os="linux" id="card-os-linux">
+                    <div class="os-icon"><i class="fa-brands fa-linux"></i></div>
+                    <h3>Linux</h3>
+                    <p class="os-meta">Ubuntu 20.04+ / Arch Linux</p>
+                    <span class="os-format">VST3 / Standalone</span>
+                </div>
+            </div>
+
+            <!-- Download Progress Display -->
+            <div class="dl-progress-section hidden" id="dl-progress-section">
+                <div class="dl-progress-circle-wrapper">
+                    <!-- Tech circular loading indicator -->
+                    <svg class="progress-ring" width="120" height="120">
+                        <circle class="progress-ring-circle-bg" stroke="#1d1d24" stroke-width="8" fill="transparent" r="50" cx="60" cy="60" />
+                        <circle class="progress-ring-circle" stroke="#ff6b00" stroke-width="8" fill="transparent" r="50" cx="60" cy="60" id="dl-progress-bar" />
+                    </svg>
+                    <div class="progress-text-overlay" id="dl-percentage-text">0%</div>
+                </div>
+                <div class="dl-status-texts text-center">
+                    <p class="dl-status-main" id="dl-status-msg">Iniciando conexión segura...</p>
+                    <p class="dl-status-sub" id="dl-filename-msg">Preparando noeraclean_installer.exe</p>
+                </div>
+            </div>
+
+            <!-- Success Section -->
+            <div class="dl-success-section hidden text-center" id="dl-success-section">
+                <div class="success-icon"><i class="fa-solid fa-circle-check"></i></div>
+                <h3>¡Descarga Iniciada Exitosamente!</h3>
+                <p>El archivo de instalación se está descargando en tu navegador.</p>
+                <div class="success-info-box">
+                    <p><strong>¿Qué sigue?</strong> Abre el instalador, sigue las instrucciones y escanea la carpeta de plugins en tu DAW favorito (Reaper, FL Studio, Ableton Live, Logic Pro, etc.).</p>
+                </div>
+                <button class="btn btn-primary" id="btn-dl-finish">Finalizar</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- CREATE FORUM THREAD MODAL -->
+    <div class="modal-overlay hidden" id="create-thread-modal">
+        <div class="modal-card modal-thread-card">
+            <button class="modal-close-btn" id="btn-close-thread-modal"><i class="fa-solid fa-xmark"></i></button>
+            <div class="modal-header">
+                <span class="modal-badge"><i class="fa-solid fa-message"></i> Comunidad</span>
+                <h2>Crear un Nuevo Hilo</h2>
+                <p>Comparte tus inquietudes, presets, dudas o sugerencias con Mental Labs.</p>
+            </div>
+            
+            <form id="form-create-thread">
+                <div class="form-row">
+                    <div class="form-group flex-1">
+                        <label for="thread-author">Tu Nombre / Usuario</label>
+                        <input type="text" id="thread-author" placeholder="Ej. Humbucker_Power" required class="forum-input">
+                    </div>
+                    <div class="form-group flex-1">
+                        <label for="thread-category">Categoría</label>
+                        <select id="thread-category" required class="forum-select">
+                            <option value="presets">Presets e Instrumentos</option>
+                            <option value="general">Discusión General</option>
+                            <option value="bugs">Reporte de Bugs</option>
+                            <option value="suggestions">Sugerencias</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group flex-1">
+                        <label for="thread-title">Título del Hilo</label>
+                        <input type="text" id="thread-title" placeholder="Ej. El mejor preset de crunch británico para NoEraClean" required class="forum-input">
+                    </div>
+                    <div class="form-group flex-custom-tag">
+                        <label for="thread-tag">Tag Rápido</label>
+                        <input type="text" id="thread-tag" placeholder="Ej. Preset, Reaper, V1.0" class="forum-input">
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="thread-body">Detalles de la Publicación</label>
+                    <textarea id="thread-body" rows="6" placeholder="Escribe con detalle lo que quieres contar. Si es un preset, describe los ajustes; si es un bug, explica cómo reproducirlo." required class="forum-textarea"></textarea>
+                </div>
+
+                <div class="thread-form-actions">
+                    <button type="button" class="btn btn-secondary" id="btn-cancel-thread">Cancelar</button>
+                    <button type="submit" class="btn btn-accent"><i class="fa-solid fa-square-plus"></i> Publicar Hilo</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- Script loading -->
+    <script src="app.js"></script>
+</body>
+</html>
